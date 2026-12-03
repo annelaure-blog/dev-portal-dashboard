@@ -1,0 +1,34 @@
+{
+  "projects": {
+    "retail-media": {
+      "label": "Retail Media API",
+      "error": "401 Client Error: Unauthorized for url: https://metrics.readme.io/v2/pageview/total?project=retail-media&resolution=day&rangeStart=2026-11-03&rangeEnd=2026-12-03"
+    },
+    "retailer-integration": {
+      "label": "Retailer Integration",
+      "views": {
+        "30": 146,
+        "90": 294,
+        "365": 84199
+      }
+    },
+    "marketing-solutions": {
+      "label": "Marketing Solutions API",
+      "views": {
+        "30": 181,
+        "90": 555,
+        "365": 209924
+      }
+    }
+  },
+  "windows": [
+    30,
+    90,
+    365
+  ],
+  "totals": {
+    "30": 327,
+    "90": 849,
+    "365": 294123
+  }
+}
