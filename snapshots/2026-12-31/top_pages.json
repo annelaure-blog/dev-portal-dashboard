@@ -1,0 +1,124 @@
+{
+  "projects": {
+    "retail-media": {
+      "label": "Retail Media API",
+      "error": "401 Client Error: Unauthorized for url: https://metrics.readme.io/v2/pageview/top?rangeStart=2025-01-01&rangeEnd=2026-01-01&resolution=day&limit=10"
+    },
+    "retailer-integration": {
+      "label": "Retailer Integration",
+      "items": [
+        {
+          "title": "/docs/product-feed-parameters",
+          "views": 351,
+          "path": "/docs/product-feed-parameters"
+        },
+        {
+          "title": "/docs/whats-new",
+          "views": 284,
+          "path": "/docs/whats-new"
+        },
+        {
+          "title": "/docs/api-parameters-1",
+          "views": 199,
+          "path": "/docs/api-parameters-1"
+        },
+        {
+          "title": "/docs/format-overview",
+          "views": 152,
+          "path": "/docs/format-overview"
+        },
+        {
+          "title": "/docs/overview",
+          "views": 149,
+          "path": "/docs/overview"
+        },
+        {
+          "title": "/docs/api-calls",
+          "views": 141,
+          "path": "/docs/api-calls"
+        },
+        {
+          "title": "/docs/commerce-display-spotlight",
+          "views": 139,
+          "path": "/docs/commerce-display-spotlight"
+        },
+        {
+          "title": "/docs/onsite-display-new-formats",
+          "views": 127,
+          "path": "/docs/onsite-display-new-formats"
+        },
+        {
+          "title": "/docs/beacon-types",
+          "views": 122,
+          "path": "/docs/beacon-types"
+        },
+        {
+          "title": "/docs/product-upload-guide",
+          "views": 120,
+          "path": "/docs/product-upload-guide"
+        }
+      ]
+    },
+    "marketing-solutions": {
+      "label": "Marketing Solutions API",
+      "items": [
+        {
+          "title": "/docs/welcome-to-criteo",
+          "views": 1836,
+          "path": "/docs/welcome-to-criteo"
+        },
+        {
+          "title": "/docs/campaign-statistics",
+          "views": 394,
+          "path": "/docs/campaign-statistics"
+        },
+        {
+          "title": "/docs/analytics",
+          "views": 369,
+          "path": "/docs/analytics"
+        },
+        {
+          "title": "/reference/apiv1oauth2tokenpost",
+          "views": 333,
+          "path": "/reference/apiv1oauth2tokenpost"
+        },
+        {
+          "title": "/docs/campaigns",
+          "views": 250,
+          "path": "/docs/campaigns"
+        },
+        {
+          "title": "/docs/advertisers",
+          "views": 247,
+          "path": "/docs/advertisers"
+        },
+        {
+          "title": "/docs/onboarding-checklist",
+          "views": 244,
+          "path": "/docs/onboarding-checklist"
+        },
+        {
+          "title": "/changelog",
+          "views": 205,
+          "path": "/changelog"
+        },
+        {
+          "title": "/docs/audiences",
+          "views": 188,
+          "path": "/docs/audiences"
+        },
+        {
+          "title": "/docs/authentication",
+          "views": 172,
+          "path": "/docs/authentication"
+        }
+      ]
+    }
+  },
+  "range": {
+    "start": "2025-01-01",
+    "end": "2026-01-01",
+    "days": 365
+  },
+  "limit": 10
+}
