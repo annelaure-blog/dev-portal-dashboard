@@ -1,0 +1,124 @@
+{
+  "projects": {
+    "retail-media": {
+      "label": "Retail Media API",
+      "error": "401 Client Error: Unauthorized for url: https://metrics.readme.io/v2/pageview/top?rangeStart=2026-01-01&rangeEnd=2027-01-01&resolution=day&limit=10"
+    },
+    "retailer-integration": {
+      "label": "Retailer Integration",
+      "items": [
+        {
+          "title": "/docs/api-parameters-1",
+          "views": 3735,
+          "path": "/docs/api-parameters-1"
+        },
+        {
+          "title": "/docs/product-feed-parameters",
+          "views": 3683,
+          "path": "/docs/product-feed-parameters"
+        },
+        {
+          "title": "/docs/whats-new",
+          "views": 3510,
+          "path": "/docs/whats-new"
+        },
+        {
+          "title": "/docs/overview",
+          "views": 2630,
+          "path": "/docs/overview"
+        },
+        {
+          "title": "/docs/api-calls",
+          "views": 2481,
+          "path": "/docs/api-calls"
+        },
+        {
+          "title": "/docs/product-upload-guide",
+          "views": 2093,
+          "path": "/docs/product-upload-guide"
+        },
+        {
+          "title": "/docs/onsite-display-new-formats",
+          "views": 2034,
+          "path": "/docs/onsite-display-new-formats"
+        },
+        {
+          "title": "/docs/beacon-types",
+          "views": 1793,
+          "path": "/docs/beacon-types"
+        },
+        {
+          "title": "/docs/commerce-display-spotlight",
+          "views": 1513,
+          "path": "/docs/commerce-display-spotlight"
+        },
+        {
+          "title": "/docs/api-responses",
+          "views": 1511,
+          "path": "/docs/api-responses"
+        }
+      ]
+    },
+    "marketing-solutions": {
+      "label": "Marketing Solutions API",
+      "items": [
+        {
+          "title": "/docs/welcome-to-criteo",
+          "views": 9955,
+          "path": "/docs/welcome-to-criteo"
+        },
+        {
+          "title": "/reference/apiv1oauth2tokenpost",
+          "views": 6321,
+          "path": "/reference/apiv1oauth2tokenpost"
+        },
+        {
+          "title": "/changelog",
+          "views": 4865,
+          "path": "/changelog"
+        },
+        {
+          "title": "/docs/analytics",
+          "views": 4227,
+          "path": "/docs/analytics"
+        },
+        {
+          "title": "/docs/onboarding-checklist",
+          "views": 4177,
+          "path": "/docs/onboarding-checklist"
+        },
+        {
+          "title": "/docs/campaign-statistics",
+          "views": 3921,
+          "path": "/docs/campaign-statistics"
+        },
+        {
+          "title": "/docs/campaigns",
+          "views": 3013,
+          "path": "/docs/campaigns"
+        },
+        {
+          "title": "/docs/audiences",
+          "views": 2645,
+          "path": "/docs/audiences"
+        },
+        {
+          "title": "/docs/advertisers",
+          "views": 2553,
+          "path": "/docs/advertisers"
+        },
+        {
+          "title": "/docs/marketplace-performance-outcomes",
+          "views": 2340,
+          "path": "/docs/marketplace-performance-outcomes"
+        }
+      ]
+    }
+  },
+  "range": {
+    "start": "2026-01-01",
+    "end": "2027-01-01",
+    "days": 365
+  },
+  "limit": 10
+}
